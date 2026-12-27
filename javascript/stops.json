@@ -1,0 +1,35 @@
+{
+  "depot": { "latitude": 40.733578, "longitude": -73.93738 },
+  "vans": [
+    { "name": "van-a", "costPerHour": 30 },
+    { "name": "van-b", "costPerHour": 31 },
+    { "name": "van-c", "costPerHour": 32 }
+  ],
+  "vanBoxes": 60,
+  "stops": [
+    { "id": "A-01", "street": "Broome Street, Manhattan", "place": [40.719848, -73.994949], "open": "08:00", "close": "11:00", "minutes": 15, "boxes": 6 },
+    { "id": "A-02", "street": "Bowery, Manhattan", "place": [40.721997, -73.993591], "open": "09:00", "close": "17:00", "minutes": 20, "boxes": 8 },
+    { "id": "A-03", "street": "West Broadway, Manhattan", "place": [40.723702, -74.002803], "open": "09:00", "close": "12:00", "minutes": 15, "boxes": 5 },
+    { "id": "A-04", "street": "Church Street, Manhattan", "place": [40.714124, -74.008701], "open": "08:00", "close": "17:00", "minutes": 25, "boxes": 9 },
+    { "id": "A-05", "street": "Hudson Street, Manhattan", "place": [40.719697, -74.008509], "open": "13:00", "close": "16:00", "minutes": 15, "boxes": 6 },
+    { "id": "A-06", "street": "Forsyth Street, Manhattan", "place": [40.717793, -73.993269], "open": "08:00", "close": "12:00", "minutes": 12, "boxes": 4 },
+    { "id": "A-07", "street": "Lafayette Street, Manhattan", "place": [40.721863, -73.99771], "open": "12:00", "close": "15:00", "minutes": 15, "boxes": 7 },
+    { "id": "A-08", "street": "Greenwich Street, Manhattan", "place": [40.723576, -74.009634], "open": "10:00", "close": "17:00", "minutes": 20, "boxes": 5 },
+    { "id": "B-01", "street": "India Street, Brooklyn", "place": [40.731595, -73.961551], "open": "08:00", "close": "10:00", "minutes": 15, "boxes": 6 },
+    { "id": "B-02", "street": "Wythe Avenue, Brooklyn", "place": [40.714608, -73.965126], "open": "09:00", "close": "17:00", "minutes": 20, "boxes": 8 },
+    { "id": "B-03", "street": "Kent Avenue, Brooklyn", "place": [40.715152, -73.966438], "open": "08:00", "close": "17:00", "minutes": 12, "boxes": 5 },
+    { "id": "B-04", "street": "Manhattan Avenue, Brooklyn", "place": [40.713337, -73.94578], "open": "11:00", "close": "14:00", "minutes": 15, "boxes": 7 },
+    { "id": "B-05", "street": "Moore Street, Brooklyn", "place": [40.703778, -73.941607], "open": "08:00", "close": "17:00", "minutes": 25, "boxes": 9 },
+    { "id": "B-06", "street": "Marcy Avenue, Brooklyn", "place": [40.687559, -73.947531], "open": "12:00", "close": "16:00", "minutes": 15, "boxes": 6 },
+    { "id": "B-07", "street": "Washington Park, Brooklyn", "place": [40.693005, -73.973677], "open": "09:00", "close": "12:00", "minutes": 15, "boxes": 6 },
+    { "id": "B-08", "street": "Gold Street, Brooklyn", "place": [40.704127, -73.982699], "open": "08:00", "close": "17:00", "minutes": 15, "boxes": 8 },
+    { "id": "C-01", "street": "31st Avenue, Queens", "place": [40.7576, -73.90071], "open": "08:00", "close": "11:00", "minutes": 15, "boxes": 7 },
+    { "id": "C-02", "street": "34th Avenue, Queens", "place": [40.751931, -73.901408], "open": "08:00", "close": "17:00", "minutes": 15, "boxes": 6 },
+    { "id": "C-03", "street": "Steinway Street, Queens", "place": [40.755505, -73.921977], "open": "10:00", "close": "13:00", "minutes": 20, "boxes": 8 },
+    { "id": "C-04", "street": "10th Street, Queens", "place": [40.759096, -73.942104], "open": "13:00", "close": "17:00", "minutes": 15, "boxes": 5 },
+    { "id": "C-05", "street": "23rd Street, Queens", "place": [40.753686, -73.939873], "open": "08:00", "close": "17:00", "minutes": 12, "boxes": 4 },
+    { "id": "C-06", "street": "Queens Boulevard, Queens", "place": [40.743224, -73.917093], "open": "09:00", "close": "17:00", "minutes": 25, "boxes": 9 },
+    { "id": "C-07", "street": "Laurel Hill Boulevard, Queens", "place": [40.738106, -73.903176], "open": "14:00", "close": "17:00", "minutes": 15, "boxes": 6 },
+    { "id": "C-08", "street": "60th Street, Queens", "place": [40.71259, -73.904902], "open": "08:00", "close": "17:00", "minutes": 20, "boxes": 8 }
+  ]
+}

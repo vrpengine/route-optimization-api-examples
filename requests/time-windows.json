@@ -1,0 +1,82 @@
+{
+  "model": {
+    "globalStartTime": "2026-11-02T00:00:00-05:00",
+    "globalEndTime": "2026-11-03T00:00:00-05:00",
+    "shipments": [
+      {
+        "label": "order-1",
+        "deliveries": [
+          {
+            "arrivalLocation": {
+              "latitude": 40.7484,
+              "longitude": -73.9857
+            },
+            "duration": "300s",
+            "timeWindows": [
+              {
+                "startTime": "2026-11-02T09:00:00-05:00",
+                "endTime": "2026-11-02T11:30:00-05:00"
+              },
+              {
+                "startTime": "2026-11-02T13:30:00-05:00",
+                "endTime": "2026-11-02T17:00:00-05:00"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "order-2",
+        "deliveries": [
+          {
+            "arrivalLocation": {
+              "latitude": 40.7061,
+              "longitude": -74.0087
+            },
+            "duration": "300s"
+          }
+        ]
+      },
+      {
+        "label": "order-3",
+        "deliveries": [
+          {
+            "arrivalLocation": {
+              "latitude": 40.7794,
+              "longitude": -73.9632
+            },
+            "duration": "300s"
+          }
+        ]
+      }
+    ],
+    "vehicles": [
+      {
+        "label": "van-1",
+        "startLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "endLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "costPerHour": 30,
+        "costPerKilometer": 0.5
+      },
+      {
+        "label": "van-2",
+        "startLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "endLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "costPerHour": 30,
+        "costPerKilometer": 0.5
+      }
+    ]
+  }
+}

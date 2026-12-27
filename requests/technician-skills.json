@@ -1,0 +1,105 @@
+{
+  "model": {
+    "globalStartTime": "2026-11-02T00:00:00-05:00",
+    "globalEndTime": "2026-11-03T00:00:00-05:00",
+    "shipments": [
+      {
+        "label": "furnace-repair",
+        "deliveries": [
+          {
+            "arrivalLocation": {
+              "latitude": 40.7484,
+              "longitude": -73.9857
+            },
+            "duration": "3600s"
+          }
+        ],
+        "allowedVehicleIndices": [
+          0,
+          2
+        ]
+      },
+      {
+        "label": "leak-fix",
+        "deliveries": [
+          {
+            "arrivalLocation": {
+              "latitude": 40.7061,
+              "longitude": -74.0087
+            },
+            "duration": "2700s"
+          }
+        ],
+        "allowedVehicleIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "label": "panel-upgrade",
+        "deliveries": [
+          {
+            "arrivalLocation": {
+              "latitude": 40.7794,
+              "longitude": -73.9632
+            },
+            "duration": "5400s"
+          }
+        ],
+        "allowedVehicleIndices": [
+          2
+        ]
+      },
+      {
+        "label": "inspection",
+        "deliveries": [
+          {
+            "arrivalLocation": {
+              "latitude": 40.6782,
+              "longitude": -73.9442
+            },
+            "duration": "1800s"
+          }
+        ]
+      }
+    ],
+    "vehicles": [
+      {
+        "label": "tech-hvac",
+        "startLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "endLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "costPerHour": 40
+      },
+      {
+        "label": "tech-plumbing",
+        "startLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "endLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "costPerHour": 40
+      },
+      {
+        "label": "tech-allround",
+        "startLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "endLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "costPerHour": 55
+      }
+    ]
+  }
+}

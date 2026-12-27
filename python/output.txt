@@ -1,0 +1,38 @@
+
+van-1: 11 stops, 17.5 miles
+   8:56 AM  leave the depot
+   9:00 AM  O-1017  Greenpoint Avenue, Brooklyn (09:00-17:00)
+   9:05 AM  O-1016  Manhattan Avenue, Brooklyn (08:00-10:30)
+   9:17 AM  O-1015  Metropolitan Avenue, Brooklyn (08:00-17:00)
+   9:28 AM  O-1009  Nostrand Avenue, Brooklyn (08:00-10:00)
+   9:43 AM  O-1008  Lincoln Place, Brooklyn (08:00-17:00)
+   9:53 AM  O-1006  Bergen Street, Brooklyn (09:00-17:00)
+  10:00 AM  O-1005  Flatbush Avenue, Brooklyn (08:00-11:00)
+  10:15 AM  O-1003  Dean Street, Brooklyn (10:00-14:00)
+  10:21 AM  O-1004  State Street, Brooklyn (08:00-17:00)
+  10:32 AM  O-1001  Front Street, Brooklyn (08:00-12:00)
+  10:39 AM  O-1002  Adams Street, Brooklyn (09:00-17:00)
+  10:59 AM  back at the depot
+
+van-2: 7 stops, 19.4 miles
+  12:35 PM  leave the depot
+  12:46 PM  O-1013  Myrtle Avenue, Queens (08:00-17:00)
+  12:57 PM  O-1012  DeKalb Avenue, Brooklyn (09:00-13:00)
+   1:09 PM  O-1011  Halsey Street, Brooklyn (08:00-17:00)
+   1:17 PM  O-1010  Fulton Street, Brooklyn (11:00-15:00)
+   1:30 PM  O-1007  Vanderbilt Avenue, Brooklyn (12:00-15:00)
+   1:40 PM  O-1014  Bedford Avenue, Brooklyn (13:00-16:00)
+   2:00 PM  O-1018  Steinway Street, Queens (14:00-17:00)
+   2:16 PM  back at the depot
+
+Not planned:
+  O-1020  CANNOT_BE_PERFORMED_WITHIN_VEHICLE_TIME_WINDOWS
+  O-1019  DEMAND_EXCEEDS_VEHICLE_CAPACITY
+
+  O-1020: Its time window is outside the shift of van-1 and van-2
+  Fix: Options: Widen the stop's time window by 120 minutes on each side (van-1) at +8.71 cost.
+
+  O-1019: Needs 1,400 weight_lb, but the largest vehicle carries 1,000
+  Fix: Raise a vehicle's weight_lb limit to at least 1,400, add a larger vehicle, or split the shipment.
+
+Wrote map.html

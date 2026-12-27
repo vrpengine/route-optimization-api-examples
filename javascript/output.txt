@@ -1,0 +1,70 @@
+Morning plan
+  search: 1 s, best cost so far 395.30
+  success
+
+van-a: 10 stops, 29.0 miles, back at 2:21 PM
+   8:42 AM  A-06  Forsyth Street, Manhattan
+   9:00 AM  A-03  West Broadway, Manhattan
+  10:00 AM  A-08  Greenwich Street, Manhattan
+  10:23 AM  A-04  Church Street, Manhattan
+  10:57 AM  B-07  Washington Park, Brooklyn
+  12:00 PM  B-06  Marcy Avenue, Brooklyn
+  12:28 PM  A-07  Lafayette Street, Manhattan
+   1:00 PM  A-05  Hudson Street, Manhattan
+   1:33 PM  C-04  10th Street, Queens
+   2:00 PM  C-07  Laurel Hill Boulevard, Queens
+
+van-b: 8 stops, 14.8 miles, back at 11:26 AM
+   8:26 AM  B-01  India Street, Brooklyn
+   8:47 AM  B-03  Kent Avenue, Brooklyn
+   9:00 AM  B-02  Wythe Avenue, Brooklyn
+   9:27 AM  A-01  Broome Street, Manhattan
+   9:44 AM  A-02  Bowery, Manhattan
+  10:11 AM  B-08  Gold Street, Brooklyn
+  10:36 AM  B-05  Moore Street, Brooklyn
+  11:04 AM  B-04  Manhattan Avenue, Brooklyn
+
+van-c: 6 stops, 13.6 miles, back at 10:42 AM
+   8:24 AM  C-08  60th Street, Queens
+   8:55 AM  C-01  31st Avenue, Queens
+   9:12 AM  C-02  34th Avenue, Queens
+   9:31 AM  C-06  Queens Boulevard, Queens
+  10:00 AM  C-03  Steinway Street, Queens
+  10:24 AM  C-05  23rd Street, Queens
+
+Plan at 11:00
+  success
+
+van-a: 11 stops, 29.2 miles, back at 2:21 PM
+   8:42 AM  A-06  Forsyth Street, Manhattan  (done or on the way)
+   9:00 AM  A-03  West Broadway, Manhattan  (done or on the way)
+  10:00 AM  A-08  Greenwich Street, Manhattan  (done or on the way)
+  10:23 AM  A-04  Church Street, Manhattan  (done or on the way)
+  10:57 AM  B-07  Washington Park, Brooklyn  (done or on the way)
+  12:00 PM  B-06  Marcy Avenue, Brooklyn
+  12:28 PM  A-07  Lafayette Street, Manhattan
+  12:46 PM  R-01  Canal Street, Manhattan  <- new
+   1:00 PM  A-05  Hudson Street, Manhattan
+   1:33 PM  C-04  10th Street, Queens
+   2:00 PM  C-07  Laurel Hill Boulevard, Queens
+
+van-b: 8 stops, 14.8 miles, back at 11:26 AM
+   8:26 AM  B-01  India Street, Brooklyn  (done or on the way)
+   8:47 AM  B-03  Kent Avenue, Brooklyn  (done or on the way)
+   9:00 AM  B-02  Wythe Avenue, Brooklyn  (done or on the way)
+   9:27 AM  A-01  Broome Street, Manhattan  (done or on the way)
+   9:44 AM  A-02  Bowery, Manhattan  (done or on the way)
+  10:11 AM  B-08  Gold Street, Brooklyn  (done or on the way)
+  10:36 AM  B-05  Moore Street, Brooklyn  (done or on the way)
+  11:04 AM  B-04  Manhattan Avenue, Brooklyn
+
+van-c: 6 stops, 13.6 miles, back at 10:42 AM
+   8:24 AM  C-08  60th Street, Queens  (done or on the way)
+   8:55 AM  C-01  31st Avenue, Queens  (done or on the way)
+   9:12 AM  C-02  34th Avenue, Queens  (done or on the way)
+   9:31 AM  C-06  Queens Boulevard, Queens  (done or on the way)
+  10:00 AM  C-03  Steinway Street, Queens  (done or on the way)
+  10:24 AM  C-05  23rd Street, Queens  (done or on the way)
+
+Stops already done that moved: 0
+Wrote map.html

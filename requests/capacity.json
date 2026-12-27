@@ -1,0 +1,112 @@
+{
+  "model": {
+    "globalStartTime": "2026-11-02T00:00:00-05:00",
+    "globalEndTime": "2026-11-03T00:00:00-05:00",
+    "shipments": [
+      {
+        "label": "sofa",
+        "deliveries": [
+          {
+            "arrivalLocation": {
+              "latitude": 40.7484,
+              "longitude": -73.9857
+            },
+            "duration": "900s"
+          }
+        ],
+        "loadDemands": {
+          "weight_kg": {
+            "amount": "60"
+          },
+          "volume_l": {
+            "amount": "1200"
+          }
+        }
+      },
+      {
+        "label": "boxes",
+        "deliveries": [
+          {
+            "arrivalLocation": {
+              "latitude": 40.7061,
+              "longitude": -74.0087
+            },
+            "duration": "300s"
+          }
+        ],
+        "loadDemands": {
+          "weight_kg": {
+            "amount": "25"
+          },
+          "volume_l": {
+            "amount": "200"
+          }
+        }
+      },
+      {
+        "label": "lamp",
+        "deliveries": [
+          {
+            "arrivalLocation": {
+              "latitude": 40.7794,
+              "longitude": -73.9632
+            },
+            "duration": "300s"
+          }
+        ],
+        "loadDemands": {
+          "weight_kg": {
+            "amount": "4"
+          },
+          "volume_l": {
+            "amount": "80"
+          }
+        }
+      }
+    ],
+    "vehicles": [
+      {
+        "label": "small-van",
+        "startLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "endLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "loadLimits": {
+          "weight_kg": {
+            "maxLoad": "500"
+          },
+          "volume_l": {
+            "maxLoad": "1000"
+          }
+        },
+        "costPerHour": 30,
+        "costPerKilometer": 0.5
+      },
+      {
+        "label": "truck",
+        "startLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "endLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "loadLimits": {
+          "weight_kg": {
+            "maxLoad": "2000"
+          },
+          "volume_l": {
+            "maxLoad": "8000"
+          }
+        },
+        "costPerHour": 45,
+        "costPerKilometer": 0.9
+      }
+    ]
+  }
+}

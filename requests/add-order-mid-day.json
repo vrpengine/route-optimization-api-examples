@@ -1,0 +1,102 @@
+{
+  "model": {
+    "globalStartTime": "2026-11-02T00:00:00-05:00",
+    "globalEndTime": "2026-11-03T00:00:00-05:00",
+    "shipments": [
+      {
+        "label": "order-1",
+        "deliveries": [
+          {
+            "arrivalLocation": {
+              "latitude": 40.7484,
+              "longitude": -73.9857
+            },
+            "duration": "300s"
+          }
+        ]
+      },
+      {
+        "label": "order-2",
+        "deliveries": [
+          {
+            "arrivalLocation": {
+              "latitude": 40.7061,
+              "longitude": -74.0087
+            },
+            "duration": "300s"
+          }
+        ]
+      },
+      {
+        "label": "order-3",
+        "deliveries": [
+          {
+            "arrivalLocation": {
+              "latitude": 40.7794,
+              "longitude": -73.9632
+            },
+            "duration": "300s"
+          }
+        ]
+      }
+    ],
+    "vehicles": [
+      {
+        "label": "van-1",
+        "startLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "endLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "costPerHour": 30,
+        "costPerKilometer": 0.5
+      },
+      {
+        "label": "van-2",
+        "startLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "endLocation": {
+          "latitude": 40.7359,
+          "longitude": -73.9911
+        },
+        "costPerHour": 30,
+        "costPerKilometer": 0.5
+      }
+    ]
+  },
+  "injectedSolutionConstraint": {
+    "routes": [
+      {
+        "vehicleIndex": 0,
+        "vehicleStartTime": "2026-11-02T08:00:00-05:00",
+        "visits": [
+          {
+            "shipmentIndex": 0,
+            "startTime": "2026-11-02T08:20:00-05:00"
+          },
+          {
+            "shipmentIndex": 1
+          }
+        ]
+      }
+    ],
+    "constraintRelaxations": [
+      {
+        "vehicleIndices": [
+          0
+        ],
+        "relaxations": [
+          {
+            "level": "RELAX_VISIT_TIMES_AND_SEQUENCE_AFTER_THRESHOLD",
+            "thresholdVisitCount": 2
+          }
+        ]
+      }
+    ]
+  }
+}

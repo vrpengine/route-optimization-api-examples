@@ -1,0 +1,21 @@
+order_id,street,latitude,longitude,open,close,minutes,weight_lb
+O-1001,"Front Street, Brooklyn",40.702446,-73.990020,08:00,12:00,6,45
+O-1002,"Adams Street, Brooklyn",40.696875,-73.988945,09:00,17:00,8,120
+O-1003,"Dean Street, Brooklyn",40.687649,-73.990966,10:00,14:00,5,30
+O-1004,"State Street, Brooklyn",40.688943,-73.987683,08:00,17:00,5,25
+O-1005,"Flatbush Avenue, Brooklyn",40.680277,-73.974672,08:00,11:00,10,160
+O-1006,"Bergen Street, Brooklyn",40.679628,-73.969681,09:00,17:00,5,40
+O-1007,"Vanderbilt Avenue, Brooklyn",40.687014,-73.968494,12:00,15:00,6,55
+O-1008,"Lincoln Place, Brooklyn",40.671005,-73.953517,08:00,17:00,6,70
+O-1009,"Nostrand Avenue, Brooklyn",40.694550,-73.952518,08:00,10:00,8,95
+O-1010,"Fulton Street, Brooklyn",40.680900,-73.954152,11:00,15:00,10,140
+O-1011,"Halsey Street, Brooklyn",40.682902,-73.939608,08:00,17:00,5,35
+O-1012,"DeKalb Avenue, Brooklyn",40.697512,-73.926086,09:00,13:00,6,60
+O-1013,"Myrtle Avenue, Queens",40.700077,-73.907470,08:00,17:00,8,110
+O-1014,"Bedford Avenue, Brooklyn",40.703648,-73.960735,13:00,16:00,5,50
+O-1015,"Metropolitan Avenue, Brooklyn",40.714228,-73.946630,08:00,17:00,6,80
+O-1016,"Manhattan Avenue, Brooklyn",40.729033,-73.953628,08:00,10:30,8,130
+O-1017,"Greenpoint Avenue, Brooklyn",40.730337,-73.951906,09:00,17:00,5,45
+O-1018,"Steinway Street, Queens",40.755505,-73.921977,14:00,17:00,10,150
+O-1019,"Queens Boulevard, Queens",40.743224,-73.917093,08:00,17:00,20,1400
+O-1020,"Skillman Avenue, Queens",40.747342,-73.923937,06:00,07:00,5,30
