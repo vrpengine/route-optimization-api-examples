@@ -1,4 +1,4 @@
-"""Plan one day of deliveries: read orders.csv, ask the DayRoute Engine API for the routes, print them, draw map.html.
+"""Plan one day of deliveries: read orders.csv, ask the VRP Engine API for the routes, print them, draw map.html.
 
 Python 3.9 or newer and one package:  pip install requests   (on Windows also: pip install tzdata)
 Run it:                               python plan_routes.py orders.csv
@@ -12,8 +12,8 @@ from zoneinfo import ZoneInfo
 
 import requests
 
-API_URL = os.environ.get("DAYROUTE_API_URL", "https://solver.dayroute.app")
-API_KEY = os.environ.get("DAYROUTE_API_KEY", "dayroute-demo-public-key-v1")  # the public demo key
+API_URL = os.environ.get("DAYROUTE_API_URL", "https://api.vrpengine.com")
+API_KEY = os.environ.get("DAYROUTE_API_KEY", "vrpengine-demo-public-key-v1")  # the public demo key
 HEADERS = {"api-key": API_KEY}
 
 DAY = "2026-11-02"

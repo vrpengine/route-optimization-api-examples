@@ -2,8 +2,8 @@
 // Node.js 18 or newer, no packages to install. Keep stops.json next to this file and run: node plan_day.mjs
 import { readFile, writeFile } from 'node:fs/promises'
 
-const API_URL = process.env.DAYROUTE_API_URL ?? 'https://solver.dayroute.app'
-const API_KEY = process.env.DAYROUTE_API_KEY ?? 'dayroute-demo-public-key-v1' // the public demo key
+const API_URL = process.env.DAYROUTE_API_URL ?? 'https://api.vrpengine.com'
+const API_KEY = process.env.DAYROUTE_API_KEY ?? 'vrpengine-demo-public-key-v1' // the public demo key
 
 const DAY = '2026-11-02'
 const at = (clock) => `${DAY}T${clock}:00-05:00` // New York in November is UTC-5

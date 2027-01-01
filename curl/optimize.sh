@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Solve one request and print the answer:  ./optimize.sh ../requests/time-windows.json
 set -euo pipefail
-API_URL="${DAYROUTE_API_URL:-https://solver.dayroute.app}"
-API_KEY="${DAYROUTE_API_KEY:-dayroute-demo-public-key-v1}" # the public demo key
+API_URL="${DAYROUTE_API_URL:-https://api.vrpengine.com}"
+API_KEY="${DAYROUTE_API_KEY:-vrpengine-demo-public-key-v1}" # the public demo key
 REQUEST="${1:?usage: ./optimize.sh request.json}"
 
 # The key comes in through standard input (-H @-), so it does not show in the list of running processes.

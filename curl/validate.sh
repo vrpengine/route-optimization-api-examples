@@ -2,8 +2,8 @@
 # Check a request without solving it:  ./validate.sh ../requests/capacity.json
 # An answer with neither "error" nor "validationErrors" means the request is valid.
 set -euo pipefail
-API_URL="${DAYROUTE_API_URL:-https://solver.dayroute.app}"
-API_KEY="${DAYROUTE_API_KEY:-dayroute-demo-public-key-v1}" # the public demo key
+API_URL="${DAYROUTE_API_URL:-https://api.vrpengine.com}"
+API_KEY="${DAYROUTE_API_KEY:-vrpengine-demo-public-key-v1}" # the public demo key
 REQUEST="${1:?usage: ./validate.sh request.json}"
 
 # puts "solvingMode": "VALIDATE_ONLY" right after the first brace of the file

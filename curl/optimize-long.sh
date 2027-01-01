@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Queue a request, wait for it and print the stored request with its result:  ./optimize-long.sh ../requests/capacity.json
 set -euo pipefail
-API_URL="${DAYROUTE_API_URL:-https://solver.dayroute.app}"
-API_KEY="${DAYROUTE_API_KEY:-dayroute-demo-public-key-v1}" # the public demo key
+API_URL="${DAYROUTE_API_URL:-https://api.vrpengine.com}"
+API_KEY="${DAYROUTE_API_KEY:-vrpengine-demo-public-key-v1}" # the public demo key
 REQUEST="${1:?usage: ./optimize-long.sh request.json}"
 
 queued="$(curl --silent --show-error --fail-with-body -X POST "$API_URL/optimize-long" \
